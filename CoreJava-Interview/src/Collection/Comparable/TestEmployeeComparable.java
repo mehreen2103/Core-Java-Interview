@@ -16,7 +16,7 @@ public class TestEmployeeComparable {
 		list.add(new Employee(4, "C", "BBA"));
 
 		Collections.sort(list);
-//		 Collections.shuffle(list);
+//		Collections.shuffle(list);
 
 		for (Object o : list) {
 

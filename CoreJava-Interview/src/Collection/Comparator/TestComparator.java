@@ -12,8 +12,8 @@ public class TestComparator {
 
 		list.add(new Employee(1, "A", 50000));
 		list.add(new Employee(2, "B", 33000));
-		list.add(new Employee(3, "E", 40000));
-		list.add(new Employee(4, "D", 50000));
+		list.add(new Employee(3, "D", 40000));
+		list.add(new Employee(4, "C", 50000));
 
 		System.out.println("---------By Name-------------");
 
@@ -34,7 +34,7 @@ public class TestComparator {
 		for (Object o : list) {
 			System.out.println(o);
 		}
-
+   
 		System.out.println("-----------By ID Name-----------");
 
 		EmployeeShortByIdName byIN = new EmployeeShortByIdName();
@@ -44,6 +44,15 @@ public class TestComparator {
 		for (Object o : list) {
 			System.out.println(o);
 		}
+		
+		System.out.println("-----ById----------");
 
+		EmployeeShortById byId = new EmployeeShortById();
+
+		Collections.sort(list, byId);
+
+		for (Object o : list) {
+			System.out.println(o);
+		}
 	}
 }
