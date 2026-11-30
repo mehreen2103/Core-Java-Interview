@@ -10,10 +10,10 @@ public class TestComparator {
 
 		List list = new ArrayList();
 
-		list.add(new Employee(1, "Mehreen", 5000));
-		list.add(new Employee(3, "Mehreen", 3300));
-		list.add(new Employee(2, "Noshi", 4000));
-		list.add(new Employee(4, "Maha", 5000));
+		list.add(new Employee(1, "A", 50000));
+		list.add(new Employee(2, "B", 33000));
+		list.add(new Employee(3, "E", 40000));
+		list.add(new Employee(4, "D", 50000));
 
 		System.out.println("---------By Name-------------");
 

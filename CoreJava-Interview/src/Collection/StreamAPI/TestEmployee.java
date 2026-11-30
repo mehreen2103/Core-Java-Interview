@@ -18,6 +18,7 @@ public class TestEmployee {
 		employees.add(new Employee("E", 80000));
 
 		// firstHighest
+		System.out.println("----------FirstHighest---------");
 		employees.stream().map(e -> e.getSalary()).distinct().sorted(Comparator.reverseOrder()).limit(1)
 				.forEach(System.out::println);
 

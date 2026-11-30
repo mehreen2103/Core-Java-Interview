@@ -1,4 +1,5 @@
 package Collection.Comparable;
+
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
@@ -9,10 +10,10 @@ public class TestEmployeeComparable {
 
 		List list = new ArrayList();
 
-		list.add(new Employee(1, "Mehreen", "BCA"));
-		list.add(new Employee(2, "Mehreen", "BCA"));
-		list.add(new Employee(3, "Noshi", "BPT"));
-		list.add(new Employee(4, "Inaya", "BBA"));
+		list.add(new Employee(1, "A", "BCA"));
+		list.add(new Employee(2, "A", "BCA"));
+		list.add(new Employee(3, "B", "BPT"));
+		list.add(new Employee(4, "C", "BBA"));
 
 		Collections.sort(list);
 //		 Collections.shuffle(list);
