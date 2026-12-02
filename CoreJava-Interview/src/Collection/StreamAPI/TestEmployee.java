@@ -8,36 +8,36 @@ public class TestEmployee {
 
 	public static void main(String[] args) {
 
-		List<Employee> employees = new ArrayList<>();
+		List<Employee> list = new ArrayList<>();
 
-		employees.add(new Employee("A", 50000));
-		employees.add(new Employee("B", 70000));
-		employees.add(new Employee("C", 60000));
-		employees.add(new Employee("D", 20000));
-		employees.add(new Employee("E", 80000));
-		employees.add(new Employee("E", 80000));
+		list.add(new Employee("A", 50000));
+		list.add(new Employee("B", 70000));
+		list.add(new Employee("C", 60000));
+		list.add(new Employee("D", 20000));
+		list.add(new Employee("E", 80000));
+		list.add(new Employee("E", 80000));
 
 		// firstHighest
 		System.out.println("----------FirstHighest---------");
-		employees.stream().map(e -> e.getSalary()).distinct().sorted(Comparator.reverseOrder()).limit(1)
+		list.stream().map(e -> e.getSalary()).distinct().sorted(Comparator.reverseOrder()).limit(1)
 				.forEach(System.out::println);
 
 		System.out.println("----------SecondHighest---------");
-		employees.stream().map(e -> e.getSalary()).distinct().sorted(Comparator.reverseOrder()).skip(1).limit(1)
+		list.stream().map(e -> e.getSalary()).distinct().sorted(Comparator.reverseOrder()).skip(1).limit(1)
 				.forEach(System.out::println);
 
 		System.out.println("-----Salary greator than 20000------");
 
-		employees.stream().filter(e -> e.getSalary() > 20000).forEach(e -> System.out.println(e.getSalary()));
+		list.stream().filter(e -> e.getSalary() > 20000).forEach(e -> System.out.println(e.getSalary()));
 
 		System.out.println("-----------AccendingOreder----------");
 		
 		// ascending order
-		employees.stream().map(e -> e.getSalary()).distinct().sorted().forEach(System.out::println);
+		list.stream().map(e -> e.getSalary()).distinct().sorted().forEach(System.out::println);
 		System.out.println("-------------firstLowest-----------");
-		employees.stream().map(e -> e.getSalary()).distinct().sorted().limit(1).forEach(System.out::println);
+		list.stream().map(e -> e.getSalary()).distinct().sorted().limit(1).forEach(System.out::println);
 		System.out.println("------------SecondLowest---------");
-		employees.stream().map(e -> e.getSalary()).distinct().sorted().skip(1).limit(1).forEach(System.out::println);
+		list.stream().map(e -> e.getSalary()).distinct().sorted().skip(1).limit(1).forEach(System.out::println);
 
 	}
 
