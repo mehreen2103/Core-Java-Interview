@@ -26,3 +26,8 @@ public class KeyboardToFile {
 	}
 
 }
+
+//- FileWriter → File me data write karta hai.
+//- nextLine() → Puri line input leta hai.
+//- write() → Data file me likhta hai.
+//- close() → File aur Scanner ko close karta hai.
