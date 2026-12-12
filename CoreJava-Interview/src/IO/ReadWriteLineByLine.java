@@ -13,6 +13,7 @@ public class ReadWriteLineByLine {
 		BufferedReader reader = new BufferedReader(new FileReader("D:\\io\\keyboard.txt"));
 
 		BufferedWriter writer = new BufferedWriter(new FileWriter("D:\\io\\output.txt"));
+		
 		String line = reader.readLine();
 
 		while (line != null) {

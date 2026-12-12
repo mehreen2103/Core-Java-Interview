@@ -4,6 +4,7 @@ import java.io.File;
 import java.sql.Date;
 
 public class FileInfo {
+	
 	public static void main(String[] args) {
 
 		File f = new File("D:\\io\\Keyboard.txt");
@@ -23,7 +24,9 @@ public class FileInfo {
 			System.out.println("Modified Date : " + d);
 
 			System.out.println(f.length());
+
 		} else {
+
 			System.out.println("File does not exist");
 		}
 	}

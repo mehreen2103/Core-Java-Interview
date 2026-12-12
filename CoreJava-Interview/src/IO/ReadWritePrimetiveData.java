@@ -28,7 +28,7 @@ public class ReadWritePrimetiveData {
 		System.out.println(in.readDouble());
 		System.out.println(in.readBoolean());
 		System.out.println(in.readChar());
-
+ 
 		in.close();
 	}
 

@@ -4,6 +4,7 @@ import java.io.FileInputStream;
 import java.io.FileOutputStream;
 
 public class ReadWriteBinaryData {
+	
 	public static void main(String[] args) throws Exception {
 
 		FileInputStream in = new FileInputStream("D:\\io\\hermoine.jpg");
