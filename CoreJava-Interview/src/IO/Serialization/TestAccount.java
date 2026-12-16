@@ -31,13 +31,3 @@ public class TestAccount {
 
 	}
 }
-
-//1. Serialization - Object → File
-//- Method: writeObject()
-//2. Deserialization - File → Object
-//- Method: readObject()
-//3. Serializable
-//- Marker Interface hai.
-//- Isme koi method nahi hota.
-//- Sirf JVM ko batata hai ki object serialize ho sakta hai.
-
