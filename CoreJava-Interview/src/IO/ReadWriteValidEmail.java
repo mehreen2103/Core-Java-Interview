@@ -1,5 +1,4 @@
 package IO;
-
 import java.io.BufferedReader;
 import java.io.BufferedWriter;
 import java.io.FileReader;
@@ -19,6 +18,7 @@ public class ReadWriteValidEmail {
 		while (email != null) {
 
 			if (email.matches("^[_A-Za-z0-9-]+(\\.[_A-Za-z0-9-]+)*@[A-Za-z0-9]+(\\.[A-Za-z0-9]+)*(\\.[A-Za-z]{2,})$")) {
+
 				System.out.println(email);
 
 				bw.write(email);

@@ -6,9 +6,9 @@ import java.io.FileInputStream;
 import java.io.FileOutputStream;
 
 public class ReadWritePrimetiveData {
-	
+
 	public static void main(String[] args) throws Exception {
-		
+
 //		primitive.txt file banegi.
 //		Note: Is file ko Notepad me khologe to readable text nahi dikhega,
 //		kyunki DataOutputStream data ko binary format me store karta hai.
@@ -28,7 +28,7 @@ public class ReadWritePrimetiveData {
 		System.out.println(in.readDouble());
 		System.out.println(in.readBoolean());
 		System.out.println(in.readChar());
- 
+
 		in.close();
 	}
 
