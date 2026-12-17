@@ -4,7 +4,7 @@ public class TestDaemonThread {
 
 	public static void main(String[] args) {
 
-		DaemonThread t1 = new DaemonThread("Deomon Thread");
+		DaemonThread t1 = new DaemonThread("Daemon Thread");
 
 		t1.setDaemon(true);
 		t1.start();
@@ -17,8 +17,14 @@ public class TestDaemonThread {
 			} catch (InterruptedException e) {
 				e.printStackTrace();
 			}
+			
 			System.out.println(i + " main Thread");
 		}
 	}
 
 }
+//- Daemon Thread background me chalne wala thread hota hai.
+//- Ye User Thread ki help karta hai.
+//- setDaemon(true) start() se pehle call karna zaroori hai.
+//- Agar sirf Daemon Threads bachi ho, to JVM unhe automatically terminate kar deti hai.
+//- while(true) hone ke baad bhi program terminate ho jata hai kyunki Daemon Thread JVM ko alive nahi rakhta.
