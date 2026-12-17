@@ -1,5 +1,4 @@
 package IO.Serialization;
-
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
 import java.io.FileOutputStream;

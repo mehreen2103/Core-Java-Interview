@@ -4,10 +4,12 @@ import java.io.Serializable;
 
 public class Account implements Serializable {
 
+	public transient int id;
 	String name;
 	int balance;
 
-	public Account(String name, int balance) {
+	public Account(int id, String name, int balance) {
+		this.id = id;
 		this.name = name;
 		this.balance = balance;
 
@@ -15,7 +17,7 @@ public class Account implements Serializable {
 
 	@Override
 	public String toString() {
-		return name + " " + balance;
+		return id + " " + name + " " + balance;
 	}
 
 }

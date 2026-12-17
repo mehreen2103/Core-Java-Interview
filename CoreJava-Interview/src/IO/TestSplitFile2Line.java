@@ -19,7 +19,7 @@ public class TestSplitFile2Line {
 
 			BufferedWriter writer = new BufferedWriter(new FileWriter("D:\\io\\Split" + fileNo + ".txt"));
 
-//			Har file me sirf 2 lines store hogi 
+//			Har file me sirf 2 lines store hogi  
 			for (int i = 1; i <= 2; i++) {
 
 //				Agar aur line nahi bachi to loop se bahar aa jao.
