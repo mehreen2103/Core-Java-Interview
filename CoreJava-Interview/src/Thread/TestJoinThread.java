@@ -1,8 +1,5 @@
 package Thread;
 
-//join() current thread ko wait karwata hai 
-//jab tak jis thread par join() lagaya hai,
-//woh apna kaam complete na kar de.
 public class TestJoinThread {
 
 	public static void main(String[] args) {
