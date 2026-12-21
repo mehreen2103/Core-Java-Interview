@@ -4,25 +4,34 @@ public class Account {
 
 	private int balance = 0;
 
-	public int getBalance() {
-		return balance;
-	}
-
 	public void setBalance(int balance) {
+		
+		try {
+			Thread.sleep(200);
+			
+		} catch (InterruptedException e) {
+			e.printStackTrace();
+		}
 		this.balance = balance;
 	}
 
-	public void deposit(String name, int amount) {
-
-//		int total = getBalance() + amount;
-//		setBalance(total);
-//		System.out.println(name + " " + getBalance());
-
-		synchronized (this) { // Ek time par sirf ek thread hi is block ke andar aa sakta hai.
-			int total = getBalance() + amount;
-			setBalance(total);
-			System.out.println(name + " " + getBalance());
+	public int getBalance() {
+		
+		try {
+			Thread.sleep(200);
+			
+		} catch (InterruptedException e) {
+			e.printStackTrace();
 		}
+		return balance;
 	}
 
+	public synchronized void deposite(String name, int amt) {
+
+		int total = getBalance() + amt;
+
+		setBalance(total);
+
+		System.out.println(name + " " + getBalance());
+	}
 }

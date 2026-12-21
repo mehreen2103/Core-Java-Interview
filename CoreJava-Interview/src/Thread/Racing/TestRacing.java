@@ -11,7 +11,6 @@ public class TestRacing {
 		t1.start();
 		t2.start();
 	}
-
 	/*
 	 * Sir,
 	 * 
@@ -19,5 +18,4 @@ public class TestRacing {
 	 * aur result unke execution timing par depend karta hai, us situation ko race
 	 * condition kehte hain.
 	 */
-
 }
