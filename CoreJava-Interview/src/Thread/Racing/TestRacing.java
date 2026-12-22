@@ -11,11 +11,5 @@ public class TestRacing {
 		t1.start();
 		t2.start();
 	}
-	/*
-	 * Sir,
-	 * 
-	 * jab multiple threads same shared data ko ek saath access ya modify karte hain
-	 * aur result unke execution timing par depend karta hai, us situation ko race
-	 * condition kehte hain.
-	 */
+	
 }

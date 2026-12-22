@@ -13,7 +13,7 @@ public class Racing extends Thread {
 	@Override
 	public void run() {
 		for (int i = 1; i <= 5; i++) {
-			acc.deposite(name, 1000);
+			acc.deposit(name, 1000);
 		}
 	}
 

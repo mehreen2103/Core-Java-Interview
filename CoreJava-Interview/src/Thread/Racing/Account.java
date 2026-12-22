@@ -12,6 +12,7 @@ public class Account {
 		} catch (InterruptedException e) {
 			e.printStackTrace();
 		}
+		
 		this.balance = balance;
 	}
 
@@ -23,10 +24,11 @@ public class Account {
 		} catch (InterruptedException e) {
 			e.printStackTrace();
 		}
+		
 		return balance;
 	}
 
-	public synchronized void deposite(String name, int amt) {
+	public synchronized void deposit(String name, int amt) {
 
 		int total = getBalance() + amt;
 

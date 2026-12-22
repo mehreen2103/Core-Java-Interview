@@ -21,9 +21,3 @@ public class TestJoinThread {
 	}
 
 }
-
-//- join() method Thread class ka method hai.
-//- join() current thread ko wait karwata hai.
-//- Jab tak jis thread par join() lagaya hai woh complete nahi hota, tab tak agla code execute nahi hota.
-//- join() se threads ko sequence/order me execute karwa sakte hain.
-//- join() InterruptedException throw karta hai, isliye ise try-catch ya throws ke saath use karna padta hai.
